@@ -1,0 +1,43 @@
+{
+  "skill": {
+    "name": "permanent-memory",
+    "version": "1.0.0",
+    "description": "永久记忆管理系统 - 为AI助手提供可靠的记忆存储",
+    "author": "JARVIS",
+    "license": "MIT"
+  },
+  "config": {
+    "workspaceDir": "~/.openclaw/workspace",
+    "memoryDir": "~/.openclaw/workspace/memory",
+    "archiveInterval": "monthly",
+    "backupEnabled": true,
+    "gitEnabled": true,
+    "retentionDays": 90,
+    "maxCurrentFiles": 100,
+    "compressionEnabled": true
+  },
+  "directories": {
+    "critical": "~/.openclaw/workspace",
+    "current": "~/.openclaw/workspace/memory/current",
+    "recent": "~/.openclaw/workspace/memory/recent",
+    "yearly": "~/.openclaw/workspace/memory/yearly",
+    "archive": "~/.openclaw/workspace/memory/archive",
+    "backup": "~/.openclaw/backups"
+  },
+  "files": {
+    "core": [
+      "SOUL.md",
+      "USER.md",
+      "AGENTS.md",
+      "TOOLS.md",
+      "HEARTBEAT.md",
+      "MEMORY.md"
+    ]
+  },
+  "cron": {
+    "gitCommit": "0 23 * * *",
+    "monthlyArchive": "0 0 1 * *",
+    "quarterlyArchive": "0 0 1 1,4,7,10 *",
+    "backup": "0 2 * * 0"
+  }
+}
